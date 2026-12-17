@@ -12,3 +12,4 @@ print("Alamat       :", alamat, "\n                Kota ", kota)
 print("Hobi         :", hobi)
 
 print("========================================")
+print("Status: Selesai Praktik Git")
